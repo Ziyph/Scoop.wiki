@@ -9,9 +9,11 @@ Scoop doesn't care how the keys are ordered in a manifest. As a result, I have c
         * identifier
         * url
     * notes
+
 2. **Dependencies/Suggestions**
     * depends
     * suggest
+
 3. **Download/Extraction**
     * architecture
         * 32bit
@@ -22,6 +24,7 @@ Scoop doesn't care how the keys are ordered in a manifest. As a result, I have c
     * extract_dir
     * extract_to
     * cookie (undocumented)
+
 3. **Installation/Uninstallation**
     * innosetup
     * pre_install
@@ -37,15 +40,18 @@ Scoop doesn't care how the keys are ordered in a manifest. As a result, I have c
         * script
         * args
     * post_uninstall
+
 4. **Integration**
     * bin
     * shortcuts
     * psmodule
         * name
+
 5. **Environment/State**
     * env_add_path
     * env_set
     * persist
+
 6. **Updating**
     * checkver
     * autoupdate
