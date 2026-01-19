@@ -6,8 +6,8 @@ Scoop doesn't care how the keys are ordered in a manifest. As a result, I have c
     * description
     * homepage
     * license
-    * identifier
-    * url
+        * identifier
+        * url
     * notes
 2. **Dependencies/Suggestions**
     * depends
