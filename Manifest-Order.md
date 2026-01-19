@@ -17,8 +17,8 @@ Scoop doesn't care how the keys are ordered in a manifest. As a result, I have c
         * 32bit
         * 64bit
         * arm64
-    * url (or per-arch under architecture)
-    * hash (or per-arch under architecture)
+    * url (or per-architecture under `architecture`)
+    * hash (or per-architecture under `architecture`)
     * extract_dir
     * extract_to
     * cookie (undocumented)
